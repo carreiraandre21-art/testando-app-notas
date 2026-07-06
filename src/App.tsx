@@ -78,7 +78,7 @@ export default function App() {
     <View style={styles.container}>
       {/* Cabeçalho */}
       <View style={styles.header}>
-        <Text style={styles.headerTitle}>📝 Remember</Text>
+        <Text style={styles.headerTitle}>📝 CADERNO DE ANOTAÇÕES</Text>
         <Text style={styles.headerSubtitle}>Seu app de notas</Text>
       </View>
 
@@ -118,7 +118,7 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#f9f9f9',
+    backgroundColor: '#ffffff',
   },
   header: {
     backgroundColor: '#8b5a5a',
